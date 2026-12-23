@@ -1,0 +1,11 @@
+{
+  "name": "pokeca-image",
+  "displayName": "ポケカ画像取得",
+  "version": "1.0.0",
+  "description": "ポケモンカードの型番とカード名から、日本語版のカード画像をTCGdexで探します（非公式・個人利用向け）",
+  "author": { "name": "yoichi-project01", "url": "https://github.com/yoichi-project01" },
+  "homepage": "https://github.com/yoichi-project01/pokeca-image",
+  "repository": "https://github.com/yoichi-project01/pokeca-image",
+  "license": "MIT",
+  "keywords": ["pokemon-card", "tcg", "tcgdex", "japanese"]
+}

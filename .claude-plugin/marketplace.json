@@ -1,0 +1,8 @@
+{
+  "name": "yoichi-pokeca",
+  "owner": { "name": "yoichi-project01" },
+  "description": "ポケモンカード関連のClaude用プラグイン（非公式）",
+  "plugins": [
+    { "name": "pokeca-image", "source": "./", "description": "型番とカード名から日本語版カードの画像をTCGdexで探す" }
+  ]
+}
